@@ -1,0 +1,15 @@
+n = int(input("Enter the number of elements :"))
+
+product = []
+for i in range(n):
+    item = input("Enter the product name :")
+    product.append(item)
+
+price = []
+for i in range(n):
+    item_price = float(input("Enter the price :"))
+    price.append(item_price)
+
+result = dict(zip(product, price))
+
+print("The product and price are :"+str(result))
